@@ -1,0 +1,286 @@
+{% extends 'core/base.html' %}
+{% block title %}InDataAI — Innovating Digital Solutions Since 2019{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section style="background:linear-gradient(135deg,#0b1d3a 0%,#112240 100%);
+                min-height:92vh;display:flex;align-items:center;
+                padding:0;position:relative;overflow:hidden;">
+  <!-- Background glow effects -->
+  <div style="position:absolute;width:600px;height:600px;border-radius:50%;
+              background:radial-gradient(circle,rgba(14,165,233,0.15),transparent 70%);
+              top:-100px;right:-100px;pointer-events:none;"></div>
+  <div style="position:absolute;width:400px;height:400px;border-radius:50%;
+              background:radial-gradient(circle,rgba(99,102,241,0.12),transparent 70%);
+              bottom:0;left:-50px;pointer-events:none;"></div>
+
+  <div class="container py-5">
+    <div class="row align-items-center g-5">
+
+      <!-- Left: Headline + CTA -->
+      <div class="col-lg-6">
+        <span class="section-tag" style="background:rgba(14,165,233,0.15);color:#7dd3fc;">
+          <i class="bi bi-stars me-2"></i>Digital Growth Since 2019
+        </span>
+        <h1 style="color:#fff;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.1;font-weight:800;margin-top:14px;">
+          Innovating Digital<br>
+          <span style="color:#0ea5e9;">Solutions</span> Since 2019
+        </h1>
+        <p style="color:rgba(255,255,255,0.7);font-size:1.1rem;line-height:1.8;max-width:500px;margin-top:18px;">
+          InDataAI is a fast-growing software startup in Hubli. We empower businesses
+          with modern technology — from Real Estate CRM to mobile apps, AI automation,
+          and complete web development services.
+        </p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="{% url 'services' %}" class="btn-main">
+            Find Solutions <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+          <a href="{% url 'contact' %}" class="btn-outline">Get Free Quote</a>
+        </div>
+
+        <!-- Stats Row -->
+        <div class="d-flex flex-wrap gap-4 mt-5 pt-3"
+             style="border-top:1px solid rgba(255,255,255,0.1);">
+          <div>
+            <div style="font-size:2rem;font-weight:800;color:#0ea5e9;font-family:'Space Grotesk',sans-serif;">6+</div>
+            <div style="color:rgba(255,255,255,0.6);font-size:0.85rem;">Years Experience</div>
+          </div>
+          <div>
+            <div style="font-size:2rem;font-weight:800;color:#0ea5e9;font-family:'Space Grotesk',sans-serif;">200+</div>
+            <div style="color:rgba(255,255,255,0.6);font-size:0.85rem;">Projects Delivered</div>
+          </div>
+          <div>
+            <div style="font-size:2rem;font-weight:800;color:#0ea5e9;font-family:'Space Grotesk',sans-serif;">50+</div>
+            <div style="color:rgba(255,255,255,0.6);font-size:0.85rem;">Happy Clients</div>
+          </div>
+          <div>
+            <div style="font-size:2rem;font-weight:800;color:#10b981;font-family:'Space Grotesk',sans-serif;">4.8★</div>
+            <div style="color:rgba(255,255,255,0.6);font-size:0.85rem;">JustDial Rating</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Feature Cards Grid -->
+      <div class="col-lg-6">
+        <div class="row g-3">
+          <div class="col-6">
+            <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);
+                        border-radius:18px;padding:28px 22px;">
+              <div style="width:48px;height:48px;background:rgba(14,165,233,0.2);border-radius:12px;
+                          display:flex;align-items:center;justify-content:center;
+                          color:#0ea5e9;font-size:1.4rem;margin-bottom:14px;">
+                <i class="bi bi-robot"></i>
+              </div>
+              <h6 style="color:#fff;margin-bottom:6px;">AI & ML Solutions</h6>
+              <p style="color:rgba(255,255,255,0.5);font-size:0.83rem;margin:0;">Intelligent automation</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);
+                        border-radius:18px;padding:28px 22px;margin-top:24px;">
+              <div style="width:48px;height:48px;background:rgba(99,102,241,0.2);border-radius:12px;
+                          display:flex;align-items:center;justify-content:center;
+                          color:#a78bfa;font-size:1.4rem;margin-bottom:14px;">
+                <i class="bi bi-globe2"></i>
+              </div>
+              <h6 style="color:#fff;margin-bottom:6px;">Web Development</h6>
+              <p style="color:rgba(255,255,255,0.5);font-size:0.83rem;margin:0;">Fast & responsive</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);
+                        border-radius:18px;padding:28px 22px;">
+              <div style="width:48px;height:48px;background:rgba(16,185,129,0.2);border-radius:12px;
+                          display:flex;align-items:center;justify-content:center;
+                          color:#4ade80;font-size:1.4rem;margin-bottom:14px;">
+                <i class="bi bi-phone-fill"></i>
+              </div>
+              <h6 style="color:#fff;margin-bottom:6px;">Mobile Apps</h6>
+              <p style="color:rgba(255,255,255,0.5);font-size:0.83rem;margin:0;">Android & iOS</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);
+                        border-radius:18px;padding:28px 22px;margin-top:24px;">
+              <div style="width:48px;height:48px;background:rgba(249,115,22,0.2);border-radius:12px;
+                          display:flex;align-items:center;justify-content:center;
+                          color:#fb923c;font-size:1.4rem;margin-bottom:14px;">
+                <i class="bi bi-house-door-fill"></i>
+              </div>
+              <h6 style="color:#fff;margin-bottom:6px;">Real Estate CRM</h6>
+              <p style="color:rgba(255,255,255,0.5);font-size:0.83rem;margin:0;">Leads & automation</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section style="background:#f8fafc;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-tag">Smart Services</span>
+      <h2 class="section-title mt-2">IT Digital Services</h2>
+      <p class="section-subtitle mx-auto mt-3">
+        Premium technology services that accelerate growth and reduce operational friction.
+      </p>
+    </div>
+    <div class="row g-4">
+      {% for service in services %}
+      <div class="col-lg-4 col-md-6">
+        <div class="service-card">
+          <div class="svc-icon" style="background:rgba(14,165,233,0.1);color:#0ea5e9;">
+            <i class="bi {{ service.icon_class }}"></i>
+          </div>
+          <h5 style="color:#0b1d3a;margin-bottom:12px;">{{ service.title }}</h5>
+          <p style="color:#64748b;font-size:0.93rem;line-height:1.75;">{{ service.description }}</p>
+          <a href="{% url 'services' %}"
+             style="color:#0ea5e9;font-weight:600;font-size:0.9rem;display:inline-flex;align-items:center;gap:6px;margin-top:14px;">
+            Read More <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+      {% empty %}
+      <div class="col-12 text-center py-4 text-muted">
+        No services found. Add them via <a href="/admin/">Admin Panel</a>.
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT STRIP -->
+<section style="background:#fff;">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title mt-2">IT Infrastructure<br>Most Active Solutions</h2>
+        <p class="section-subtitle mt-3">
+          Founded in 2019 in Hubli, InDataAI delivers smart, scalable software
+          solutions for businesses of all sizes — from startups to enterprises.
+        </p>
+        <div class="row g-3 mt-2">
+          {% for item in "1234"|make_list %}{% endfor %}
+          <div class="col-6"><div class="d-flex gap-2 align-items-center"><i class="bi bi-check-circle-fill" style="color:#0ea5e9;"></i><span style="font-weight:600;font-size:0.92rem;">Data Management Experts</span></div></div>
+          <div class="col-6"><div class="d-flex gap-2 align-items-center"><i class="bi bi-check-circle-fill" style="color:#0ea5e9;"></i><span style="font-weight:600;font-size:0.92rem;">Mobile App Developments</span></div></div>
+          <div class="col-6"><div class="d-flex gap-2 align-items-center"><i class="bi bi-check-circle-fill" style="color:#0ea5e9;"></i><span style="font-weight:600;font-size:0.92rem;">IT Infrastructure Solutions</span></div></div>
+          <div class="col-6"><div class="d-flex gap-2 align-items-center"><i class="bi bi-check-circle-fill" style="color:#0ea5e9;"></i><span style="font-weight:600;font-size:0.92rem;">Data Analytics Consulting</span></div></div>
+        </div>
+        <a href="{% url 'about' %}" class="btn-dark mt-4">Learn More</a>
+      </div>
+      <div class="col-lg-6">
+        <div class="row g-3">
+          <div class="col-6">
+            <div style="background:linear-gradient(135deg,#0ea5e9,#0284c7);border-radius:20px;padding:36px;color:#fff;text-align:center;">
+              <div style="font-size:2.8rem;font-weight:800;font-family:'Space Grotesk',sans-serif;">6+</div>
+              <div style="font-size:0.9rem;opacity:0.85;">Years Experience</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:20px;padding:36px;text-align:center;margin-top:24px;">
+              <div style="font-size:2.8rem;font-weight:800;color:#6366f1;font-family:'Space Grotesk',sans-serif;">200+</div>
+              <div style="font-size:0.9rem;color:#64748b;">Projects Done</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:20px;padding:36px;text-align:center;">
+              <div style="font-size:2.8rem;font-weight:800;color:#10b981;font-family:'Space Grotesk',sans-serif;">50+</div>
+              <div style="font-size:0.9rem;color:#64748b;">Happy Clients</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="background:linear-gradient(135deg,#6366f1,#4f46e5);border-radius:20px;padding:36px;color:#fff;text-align:center;margin-top:24px;">
+              <div style="font-size:2.8rem;font-weight:800;font-family:'Space Grotesk',sans-serif;">4.8★</div>
+              <div style="font-size:0.9rem;opacity:0.85;">Client Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section style="background:#f8fafc;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-tag">Praise & Feedback</span>
+      <h2 class="section-title mt-2">Customer Experiences</h2>
+    </div>
+    <div class="row g-4">
+      {% for t in testimonials %}
+      <div class="col-lg-4 col-md-6">
+        <div class="test-card">
+          <div style="color:#fbbf24;margin-bottom:14px;">
+            {% for i in "12345"|make_list %}<i class="bi bi-star-fill"></i>{% endfor %}
+          </div>
+          <p style="color:#1e293b;line-height:1.8;font-size:0.95rem;font-style:italic;">
+            "{{ t.feedback }}"
+          </p>
+          <div class="d-flex align-items-center gap-3 mt-4">
+            <div class="avatar">{{ t.client_name|first }}</div>
+            <div>
+              <div style="font-weight:700;font-size:0.95rem;">{{ t.client_name }}</div>
+              <div style="color:#64748b;font-size:0.83rem;">{{ t.company }}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% empty %}
+      <div class="col-12 text-center text-muted">No testimonials yet.</div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO PREVIEW -->
+<section style="background:#fff;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-tag">Our Products</span>
+      <h2 class="section-title mt-2">Our Software Products</h2>
+    </div>
+    <div class="row g-4">
+      {% for p in portfolio %}
+      <div class="col-lg-4 col-md-6">
+        <div class="port-card">
+          <div class="port-head"
+               style="background:{% cycle 'linear-gradient(135deg,#e0f2fe,#bae6fd)' 'linear-gradient(135deg,#ede9fe,#c4b5fd)' 'linear-gradient(135deg,#d1fae5,#a7f3d0)' %};">
+            {% if "Real Estate" in p.title %}🏠{% elif "Law" in p.title %}⚖️{% else %}🎓{% endif %}
+          </div>
+          <div style="padding:24px;">
+            <span class="port-badge">{{ p.category }}</span>
+            <h5 style="color:#0b1d3a;font-size:1.05rem;margin-bottom:8px;">{{ p.title }}</h5>
+            <p style="color:#64748b;font-size:0.88rem;line-height:1.7;margin:0;">{{ p.description }}</p>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="text-center mt-5">
+      <a href="{% url 'portfolio' %}" class="btn-dark">View All Products</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section style="background:linear-gradient(135deg,#0b1d3a,#112240);padding:70px 0;">
+  <div class="container text-center">
+    <h2 style="color:#fff;font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:800;">
+      Ready to Build Something Great?
+    </h2>
+    <p style="color:rgba(255,255,255,0.7);max-width:460px;margin:14px auto 0;line-height:1.8;">
+      Let's talk about your project. We offer free consultation and estimate.
+    </p>
+    <a href="{% url 'contact' %}" class="btn-main mt-4" style="padding:15px 38px;font-size:1rem;">
+      Get Free Consultation <i class="bi bi-arrow-right ms-2"></i>
+    </a>
+  </div>
+</section>
+
+{% endblock %}

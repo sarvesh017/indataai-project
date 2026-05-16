@@ -1,0 +1,63 @@
+{% extends 'core/base.html' %}
+{% block title %}Services — InDataAI{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+  <div class="container position-relative">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="{% url 'home' %}">Home</a></li>
+        <li class="breadcrumb-item active">Services</li>
+      </ol>
+    </nav>
+    <h1 class="mt-2">Our Services</h1>
+    <p style="color:rgba(255,255,255,0.7);max-width:500px;margin-top:10px;">
+      Premium technology services that accelerate growth and reduce operational friction.
+    </p>
+  </div>
+</section>
+
+<section style="background:#f8fafc;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-tag">Smart Services</span>
+      <h2 class="section-title mt-2">IT Digital Services</h2>
+    </div>
+    <div class="row g-4">
+      {% for service in services %}
+      <div class="col-lg-4 col-md-6">
+        <div class="service-card">
+          <div class="svc-icon" style="background:rgba(14,165,233,0.1);color:#0ea5e9;">
+            <i class="bi {{ service.icon_class }}"></i>
+          </div>
+          <h5 style="color:#0b1d3a;margin-bottom:12px;">{{ service.title }}</h5>
+          <p style="color:#64748b;font-size:0.93rem;line-height:1.75;">{{ service.description }}</p>
+          <a href="{% url 'contact' %}" class="btn-main d-inline-block mt-4"
+             style="padding:10px 24px;font-size:0.88rem;">
+            Get a Quote <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+      {% empty %}
+      <div class="col-12 text-center text-muted py-5">
+        No services yet. Add them via <a href="/admin/">Admin Panel</a>.
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(135deg,#0b1d3a,#112240);padding:70px 0;">
+  <div class="container text-center">
+    <h2 style="color:#fff;font-weight:800;">Need a Custom Solution?</h2>
+    <p style="color:rgba(255,255,255,0.7);max-width:440px;margin:14px auto 0;">
+      Tell us your requirements and our team will build exactly what you need.
+    </p>
+    <a href="{% url 'contact' %}" class="btn-main mt-4" style="padding:14px 36px;">
+      Contact Us Today <i class="bi bi-arrow-right ms-2"></i>
+    </a>
+  </div>
+</section>
+
+{% endblock %}
